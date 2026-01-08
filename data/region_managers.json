@@ -1,0 +1,16 @@
+{
+  "North": {
+    "HN1": "Trần Biên Thùy",
+    "HN2": "Hoàng Văn Ngọc",
+    "HN3": "Nguyễn Thị Khánh Huyền",
+    "HN4": "Đặng Thị Hiền",
+    "HPO": "Ngô Thị Dịu"
+  },
+  "South": {
+    "HCM1": "Nguyễn Thành Như Huynh"
+  },
+  "area_heads": {
+    "North": "Xuân Sinh",
+    "South": "Vĩnh Hưng"
+  }
+}
