@@ -40,3 +40,10 @@ source .venv/bin/activate
 pip install -r requirements.txt
 HOMEFARM_RESET_DEMO=1 python3 app.py
 ```
+
+
+## Deploy nhanh trên Render (free)
+- Build command: `pip install -r requirements.txt`
+- Start command: `gunicorn -w 1 -b 0.0.0.0:$PORT wsgi:app`
+
+Gợi ý: Set ENV `HOMEFARM_SECRET` để đổi secret key (khuyến nghị).
